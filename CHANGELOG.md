@@ -1,3 +1,7 @@
+## v1.46.0 - 2026-11-29
+### Features
+- ff12b9a feat: add target group settings, listener addresses and complete example ([#107](https://github.com/terraform-yacloud-modules/terraform-yandex-nlb/pull/107))
+
 ## v1.45.0 - 2026-11-18
 ### Miscellaneous
 - 9b16402 ci: run semver job only on push to main ([#106](https://github.com/terraform-yacloud-modules/terraform-yandex-nlb/pull/106))
